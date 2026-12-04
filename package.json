@@ -1,0 +1,51 @@
+{
+  "name": "payguard-check",
+  "version": "0.1.0",
+  "description": "Finds payment security mistakes in vibe-coded stores: Stripe, PayPal, Lemon Squeezy, Paddle and Razorpay secrets in the browser, webhooks without signature checks, prices taken from the client and orders marked paid on the success page.",
+  "type": "module",
+  "bin": {
+    "payguard-check": "bin/payguard-check.js"
+  },
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "keywords": [
+    "stripe",
+    "paypal",
+    "lemonsqueezy",
+    "paddle",
+    "razorpay",
+    "webhook",
+    "payments",
+    "security",
+    "ecommerce",
+    "checkout",
+    "vibe-coding",
+    "price-tampering",
+    "static-analysis"
+  ],
+  "author": "Ahmad Zia (https://www.ahmadzia.com)",
+  "license": "MIT",
+  "homepage": "https://www.ahmadzia.com/tools/payguard-check",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MuhammadAhmadZia/payguard-check.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MuhammadAhmadZia/payguard-check/issues"
+  }
+}
