@@ -92,7 +92,7 @@ This tool supports **SDG target 8.10** (expand access to banking, insurance and 
 
 These are pattern-based checks, so they can miss unusual code and sometimes flag safe code. Treat every finding as "look here", not as proof. Payment flows that move real money deserve a human review; see [ahmadzia.com](https://www.ahmadzia.com).
 
-Also try [storeguard](https://www.npmjs.com/package/storeguard) to scan the live site for leaked keys and open databases.
+Also try [storeguard](https://www.npmjs.com/package/vibe-storeguard) to scan the live site for leaked keys and open databases.
 
 ## About
 
